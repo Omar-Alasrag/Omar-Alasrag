@@ -16,10 +16,22 @@ Developed during an AI internship at i-fikra; an agentic AI system translating n
 
 Full-stack ML pipeline with FastAPI, Docker, automated data validation using Pandera, experiment tracking with MLflow, and CI/CD via GitHub Actions.
 
-### 3. Custom Transformer & Hugging Face Fine-Tuning
-- [Custom Transformer Model from Scratch](https://github.com/Omar-Alasrag/custom-transformer-model-from-scratch) – From-scratch PyTorch implementation of a Sequence-to-Sequence Transformer for QA.
-- [Hugging Face Fine-Tuning Collection](https://github.com/Omar-Alasrag/Hugging_Face_Fine-Tuning_Collection) – Fine-tuning workflows for NLP tasks including Named Entity Recognition (NER), Sentiment Analysis, and sequence tasks.
+## ⭐ Featured Projects
 
+### 1. Agentic Multi-Database Text-to-Query System
+[GitHub Repository](https://github.com/Omar-Alasrag/Agentic-Multi-Database-Text-to-Query-System-LangGraph-RAG-OpenAI)
+
+Developed during an AI internship at i-fikra; an agentic AI system translating natural language into queries across SQL, NoSQL, graph, and hypergraph databases using LangGraph, semantic schema retrieval, and iterative verification.
+
+### 2. Credit Approval MLOps System
+[GitHub Repository](https://github.com/Omar-Alasrag/Credit-Approval)
+
+Full-stack ML pipeline with FastAPI, Docker, automated data validation using Pandera, experiment tracking with MLflow, and CI/CD via GitHub Actions.
+
+### 3. AI Student Attendance System Using CCTV
+[GitHub Repository](https://github.com/Omar-Alasrag/Real-Time-Classroom-Attendance-RF-DETR-ByteTrack-AuraFace)
+
+Developed with I-Fikra. A desktop-based attendance system that detects, tracks, and recognizes students in real time from classroom CCTV cameras using RF-DETR, ByteTrack, SCRFD, and AuraFace. Includes multi-frame voting, GPU-accelerated inference, and a desktop application for managing students, classes, cameras, and attendance.
 ---
 
 ## 🤖 LLM Orchestration, RAG & Agents
